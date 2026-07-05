@@ -4,6 +4,10 @@ QuantLab is an interactive Streamlit platform for portfolio analytics, financial
 
 It is designed as a portfolio-quality data analytics project for finance, statistics, quantitative analysis, and risk-management roles.
 
+## Live Demo
+
+[Open QuantLab on Streamlit](https://quantlab-portfolio-analytics.streamlit.app/)
+
 ## Features
 
 - Portfolio builder with equal-weight and custom-weight allocation
