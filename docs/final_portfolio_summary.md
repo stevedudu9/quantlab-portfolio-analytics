@@ -24,7 +24,7 @@ QuantLab is ready to present as a portfolio project.
 ## Project Folder
 
 ```text
-C:\Users\steve\Documents\Codex\2026-06-30\files-mentioned-by-the-user-quantlab\outputs\quantlab_app
+`outputs/quantlab_app`
 ```
 
 ## Best Way To Present It
